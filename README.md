@@ -8,12 +8,12 @@ The original word-card design is described in [PLAN.md](PLAN.md).
 
 ## Daily posts
 
-GitHub Actions runs `python -m bot.main` at 08:00 `Europe/Berlin`. All 60
+GitHub Actions runs `python -m bot.main` at 08:00 `Europe/Berlin`. All 90
 collocations are also listed by level in `data/words.yml`. The bot checks each
 card against that list, takes the next unposted card from `data/collocations.yml`
 in file order, sends the HTML message to Telegram, and commits the updated
-`data/state.json`. There are 60
-collocations, enough for 60 daily posts without an AI API key. Once all 60 are
+`data/state.json`. There are 90
+collocations, enough for 90 daily posts without an AI API key. Once all are
 posted, the job fails with a clear message and sends nothing until more cards
 are added. It does not silently return to unused single-word entries.
 

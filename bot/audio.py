@@ -88,8 +88,10 @@ def _ssl_context() -> ssl.SSLContext:
 
 async def _speak(sentence: str, voice: str, target: Path) -> None:
     import edge_tts.communicate
+    import edge_tts.network
 
-    edge_tts.communicate._SSL_CTX = _ssl_context()
+    # edge-tts imports SSL_CTX from network at module load time.
+    edge_tts.communicate.SSL_CTX = edge_tts.network.SSL_CTX = _ssl_context()
     await edge_tts.communicate.Communicate(sentence, voice).save(str(target))
 
 

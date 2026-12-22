@@ -660,3 +660,333 @@ eine These untermauern:
   - The study supports her thesis with new data.
   - He couldn't back up his argument with examples.
   gebrauch: Eine These mit Belegen, Daten oder Argumenten untermauern.
+eine Nachricht hinterlassen:
+  ausdruck: eine Nachricht hinterlassen
+  niveau: A2
+  bedeutung: Jemandem eine kurze Mitteilung schreiben oder aufsprechen.
+  beispiele:
+  - Ich habe dir eine Nachricht auf der Mailbox hinterlassen.
+  - Hinterlassen Sie bitte nach dem Signalton eine Nachricht.
+  beispiele_en:
+  - I left you a message on your voicemail.
+  - Please leave a message after the tone.
+  gebrauch: Jemandem eine Nachricht hinterlassen; hinterlassen ist nicht trennbar.
+Möglichkeiten abwägen:
+  ausdruck: Möglichkeiten abwägen
+  niveau: B2
+  bedeutung: Vor einer Entscheidung mehrere Optionen sorgfältig prüfen.
+  beispiele:
+  - Wir müssen die verschiedenen Möglichkeiten sorgfältig abwägen.
+  - Sie wog alle Möglichkeiten lange ab.
+  beispiele_en:
+  - We need to weigh the different options carefully.
+  - She weighed all the options for a long time.
+  gebrauch: Möglichkeiten oder Argumente abwägen; abwägen ist trennbar.
+sich auf etwas freuen:
+  ausdruck: sich auf etwas freuen
+  niveau: A2
+  bedeutung: Etwas Kommendes mit Freude erwarten.
+  beispiele:
+  - Ich freue mich auf das Wochenende.
+  - Die Kinder freuen sich auf den Ausflug.
+  beispiele_en:
+  - I'm looking forward to the weekend.
+  - The children are looking forward to the trip.
+  gebrauch: Sich auf + Akkusativ freuen bezieht sich auf etwas Zukünftiges.
+eine Voraussetzung erfüllen:
+  ausdruck: eine Voraussetzung erfüllen
+  niveau: B2
+  bedeutung: Eine notwendige Bedingung für etwas erfüllen.
+  beispiele:
+  - Für die Stelle muss man mehrere Voraussetzungen erfüllen.
+  - Sie erfüllt alle Voraussetzungen für die Zulassung.
+  beispiele_en:
+  - You have to meet several requirements for the position.
+  - She meets all the admission requirements.
+  gebrauch: Voraussetzungen für + Akkusativ erfüllen; oft im Plural.
+Hilfe anbieten:
+  ausdruck: Hilfe anbieten
+  niveau: B1
+  bedeutung: Jemandem Unterstützung vorschlagen.
+  beispiele:
+  - Kann ich dir beim Umzug Hilfe anbieten?
+  - Die Nachbarin bot uns ihre Hilfe an.
+  beispiele_en:
+  - Can I offer you help with the move?
+  - Our neighbour offered us her help.
+  gebrauch: Jemandem Hilfe anbieten; anbieten ist trennbar.
+einen Verdacht äußern:
+  ausdruck: einen Verdacht äußern
+  niveau: B2
+  bedeutung: Sagen, dass man etwas vermutet, ohne es sicher zu wissen.
+  beispiele:
+  - Die Ärztin äußerte einen Verdacht und ordnete weitere Tests an.
+  - Er wollte seinen Verdacht nicht öffentlich äußern.
+  beispiele_en:
+  - The doctor voiced a suspicion and ordered further tests.
+  - He did not want to voice his suspicion publicly.
+  gebrauch: Einen Verdacht äußern oder einen Verdacht gegen jemanden hegen.
+eine Rechnung bezahlen:
+  ausdruck: eine Rechnung bezahlen
+  niveau: A2
+  bedeutung: Den auf einer Rechnung genannten Betrag zahlen.
+  beispiele:
+  - Ich muss die Rechnung bis Freitag bezahlen.
+  - Hast du die Rechnung für das Essen schon bezahlt?
+  beispiele_en:
+  - I have to pay the bill by Friday.
+  - Have you paid the restaurant bill yet?
+  gebrauch: Eine Rechnung bezahlen oder begleichen; eine Rechnung kann auch eine Rechenaufgabe sein.
+eine Vereinbarung treffen:
+  ausdruck: eine Vereinbarung treffen
+  niveau: B1
+  bedeutung: Mit jemandem gemeinsam eine verbindliche Regelung festlegen.
+  beispiele:
+  - Wir haben eine Vereinbarung über die Arbeitszeiten getroffen.
+  - Die beiden Seiten wollen heute eine Vereinbarung treffen.
+  beispiele_en:
+  - We reached an agreement on working hours.
+  - The two sides want to reach an agreement today.
+  gebrauch: Eine Vereinbarung mit jemandem oder über etwas treffen.
+einen Zusammenhang herstellen:
+  ausdruck: einen Zusammenhang herstellen
+  niveau: C1
+  bedeutung: Eine Verbindung zwischen zwei Sachverhalten erkennen und erklären.
+  beispiele:
+  - Der Bericht stellt einen Zusammenhang zwischen Lärm und Schlafproblemen her.
+  - Aus diesen Zahlen lässt sich kein eindeutiger Zusammenhang herstellen.
+  beispiele_en:
+  - The report links noise to sleep problems.
+  - These figures do not establish a clear connection.
+  gebrauch: Einen Zusammenhang zwischen zwei Dingen herstellen; herstellen ist trennbar.
+eine Einladung annehmen:
+  ausdruck: eine Einladung annehmen
+  niveau: A2
+  bedeutung: Auf eine Einladung mit einer Zusage antworten.
+  beispiele:
+  - Vielen Dank, ich nehme die Einladung gern an.
+  - Sie hat unsere Einladung zum Abendessen angenommen.
+  beispiele_en:
+  - Thank you, I'd be happy to accept the invitation.
+  - She accepted our dinner invitation.
+  gebrauch: Eine Einladung annehmen oder ablehnen; annehmen ist trennbar.
+Kritik üben:
+  ausdruck: Kritik üben
+  niveau: B2
+  bedeutung: Öffentlich oder direkt sagen, was man an etwas schlecht findet.
+  beispiele:
+  - Die Eltern übten Kritik an der neuen Regelung.
+  - Sie übte sachliche Kritik an dem Entwurf.
+  beispiele_en:
+  - The parents criticised the new policy.
+  - She offered constructive criticism of the draft.
+  gebrauch: Kritik an + Dativ üben; sachlich oder scharf Kritik üben.
+einen Rat geben:
+  ausdruck: einen Rat geben
+  niveau: B1
+  bedeutung: Jemandem eine Empfehlung für sein weiteres Handeln geben.
+  beispiele:
+  - Kannst du mir einen Rat geben?
+  - Die Lehrerin gab ihm den Rat, früher anzufangen.
+  beispiele_en:
+  - Can you give me some advice?
+  - The teacher advised him to start earlier.
+  gebrauch: Jemandem einen Rat geben; Rat ist in dieser Bedeutung meist nicht zählbar im Englischen.
+einen Vertrag unterschreiben:
+  ausdruck: einen Vertrag unterschreiben
+  niveau: B1
+  bedeutung: Durch seine Unterschrift einem Vertrag zustimmen.
+  beispiele:
+  - Ich möchte den Vertrag vor dem Unterschreiben lesen.
+  - Beide Seiten haben den Vertrag gestern unterschrieben.
+  beispiele_en:
+  - I want to read the contract before signing it.
+  - Both parties signed the contract yesterday.
+  gebrauch: Einen Vertrag unterschreiben oder unterzeichnen; unterzeichnen klingt formeller.
+zur Ruhe kommen:
+  ausdruck: zur Ruhe kommen
+  niveau: B1
+  bedeutung: Nach Stress oder Aufregung wieder ruhig werden.
+  beispiele:
+  - Nach der Arbeit brauche ich Zeit, um zur Ruhe zu kommen.
+  - Erst am Abend kamen die Kinder zur Ruhe.
+  beispiele_en:
+  - After work I need time to unwind.
+  - The children only settled down in the evening.
+  gebrauch: Zur Ruhe kommen kann auch bedeuten, dass eine Situation sich beruhigt.
+einen Einwand vorbringen:
+  ausdruck: einen Einwand vorbringen
+  niveau: C1
+  bedeutung: Ein Gegenargument zu einem Vorschlag nennen.
+  beispiele:
+  - Gegen den Zeitplan brachte sie einen Einwand vor.
+  - Hat jemand noch einen Einwand vorzubringen?
+  beispiele_en:
+  - She raised an objection to the timetable.
+  - Does anyone have another objection to raise?
+  gebrauch: Einen Einwand gegen + Akkusativ vorbringen; vorbringen ist trennbar.
+eine Chance nutzen:
+  ausdruck: eine Chance nutzen
+  niveau: B1
+  bedeutung: Eine günstige Gelegenheit wahrnehmen.
+  beispiele:
+  - Du solltest die Chance nutzen und dich bewerben.
+  - Sie nutzte die Chance, im Ausland zu studieren.
+  beispiele_en:
+  - You should seize the opportunity and apply.
+  - She took the opportunity to study abroad.
+  gebrauch: Eine Chance nutzen oder ergreifen; eine Chance bekommen heißt sie erhalten.
+einen Termin verschieben:
+  ausdruck: einen Termin verschieben
+  niveau: A2
+  bedeutung: Einen vereinbarten Zeitpunkt auf einen anderen Tag oder eine andere Uhrzeit verlegen.
+  beispiele:
+  - Können wir den Termin auf Donnerstag verschieben?
+  - Wegen der Krankheit musste sie den Termin verschieben.
+  beispiele_en:
+  - Could we move the appointment to Thursday?
+  - She had to reschedule the appointment because she was ill.
+  gebrauch: Einen Termin auf + Akkusativ verschieben; absagen heißt, dass er nicht stattfindet.
+eine Behauptung aufstellen:
+  ausdruck: eine Behauptung aufstellen
+  niveau: B2
+  bedeutung: Etwas als wahr darstellen, ohne es unbedingt zu beweisen.
+  beispiele:
+  - Er stellte eine Behauptung auf, ohne Belege zu nennen.
+  - Solche Behauptungen sollte man sorgfältig prüfen.
+  beispiele_en:
+  - He made a claim without providing evidence.
+  - Such claims should be checked carefully.
+  gebrauch: Eine Behauptung aufstellen und sie anschließend belegen; aufstellen ist trennbar.
+Kontakt aufnehmen:
+  ausdruck: Kontakt aufnehmen
+  niveau: B1
+  bedeutung: Zum ersten Mal mit jemandem sprechen oder schreiben.
+  beispiele:
+  - Ich nehme morgen Kontakt mit der Schule auf.
+  - Die Firma hat bereits Kontakt zu uns aufgenommen.
+  beispiele_en:
+  - I'll contact the school tomorrow.
+  - The company has already contacted us.
+  gebrauch: Kontakt mit jemandem aufnehmen; aufnehmen ist trennbar.
+eine Frist versäumen:
+  ausdruck: eine Frist versäumen
+  niveau: B2
+  bedeutung: Eine Aufgabe nicht vor dem festgelegten Stichtag erledigen.
+  beispiele:
+  - Wer die Frist versäumt, muss einen neuen Antrag stellen.
+  - Sie hat die Frist für die Anmeldung knapp versäumt.
+  beispiele_en:
+  - Anyone who misses the deadline has to submit a new application.
+  - She narrowly missed the registration deadline.
+  gebrauch: Eine Frist versäumen oder verpassen; das Gegenteil ist eine Frist einhalten.
+sich etwas merken:
+  ausdruck: sich etwas merken
+  niveau: A2
+  bedeutung: Etwas im Gedächtnis behalten.
+  beispiele:
+  - Ich kann mir deine Telefonnummer nicht merken.
+  - Merk dir bitte den Namen der Straße.
+  beispiele_en:
+  - I can't remember your phone number.
+  - Please remember the name of the street.
+  gebrauch: Sich + Dativ etwas + Akkusativ merken; ich merke mir das.
+einen Standpunkt vertreten:
+  ausdruck: einen Standpunkt vertreten
+  niveau: B2
+  bedeutung: Eine eigene Meinung begründen und öffentlich dafür eintreten.
+  beispiele:
+  - In der Diskussion vertrat sie einen klaren Standpunkt.
+  - Wir vertreten in dieser Frage unterschiedliche Standpunkte.
+  beispiele_en:
+  - She took a clear position in the discussion.
+  - We hold different views on this issue.
+  gebrauch: Einen Standpunkt vertreten; eine Meinung vertreten ist ebenfalls üblich.
+einen Antrag zurückziehen:
+  ausdruck: einen Antrag zurückziehen
+  niveau: B2
+  bedeutung: Einen bereits eingereichten Antrag wieder zurücknehmen.
+  beispiele:
+  - Er zog seinen Antrag nach dem Gespräch zurück.
+  - Bis morgen können Sie den Antrag noch zurückziehen.
+  beispiele_en:
+  - He withdrew his application after the conversation.
+  - You can still withdraw the application until tomorrow.
+  gebrauch: Zurückziehen ist trennbar; einen Antrag zurückziehen ist etwas anderes als ihn ablehnen.
+eine Gewohnheit ändern:
+  ausdruck: eine Gewohnheit ändern
+  niveau: B1
+  bedeutung: Etwas, das man regelmäßig tut, bewusst anders machen.
+  beispiele:
+  - Ich möchte meine Gewohnheit ändern und früher schlafen gehen.
+  - Nach dem Umzug änderte sie einige Gewohnheiten.
+  beispiele_en:
+  - I want to change my habit and go to bed earlier.
+  - She changed some habits after the move.
+  gebrauch: Eine Gewohnheit ändern oder ablegen; sich etwas angewöhnen heißt eine neue entwickeln.
+Konsequenzen ziehen:
+  ausdruck: Konsequenzen ziehen
+  niveau: C1
+  bedeutung: Aus einer Erfahrung eine praktische Folgerung für das eigene Handeln ableiten.
+  beispiele:
+  - Aus dem Fehler müssen wir Konsequenzen ziehen.
+  - Die Leitung zog aus dem Bericht personelle Konsequenzen.
+  beispiele_en:
+  - We must draw lessons from the mistake and act on them.
+  - Management took personnel action as a result of the report.
+  gebrauch: Meist im Plural; Konsequenzen aus + Dativ ziehen.
+einen Unterschied machen:
+  ausdruck: einen Unterschied machen
+  niveau: B1
+  bedeutung: Eine spürbare Wirkung auf ein Ergebnis haben.
+  beispiele:
+  - Ein freundliches Wort kann einen Unterschied machen.
+  - Gute Vorbereitung hat bei der Prüfung einen großen Unterschied gemacht.
+  beispiele_en:
+  - A kind word can make a difference.
+  - Good preparation made a big difference in the exam.
+  gebrauch: Einen großen oder kleinen Unterschied machen; sich unterscheiden heißt anders sein.
+in Betracht kommen:
+  ausdruck: in Betracht kommen
+  niveau: B2
+  bedeutung: Als mögliche Lösung oder Wahl geeignet sein.
+  beispiele:
+  - Für die Reparatur kommen zwei Werkstätten in Betracht.
+  - Eine spätere Abreise kommt für uns nicht in Betracht.
+  beispiele_en:
+  - Two garages are options for the repair.
+  - Leaving later is not an option for us.
+  gebrauch: In Betracht kommen ist ähnlich wie in Frage kommen; in Betracht ziehen heißt prüfen.
+eine Ausnahme machen:
+  ausdruck: eine Ausnahme machen
+  niveau: B1
+  bedeutung: Eine Regel in einem einzelnen Fall nicht anwenden.
+  beispiele:
+  - Normalerweise ist das nicht erlaubt, aber heute machen wir eine Ausnahme.
+  - Kannst du für mich eine Ausnahme machen?
+  beispiele_en:
+  - It's normally not allowed, but we'll make an exception today.
+  - Can you make an exception for me?
+  gebrauch: Eine Ausnahme machen oder zulassen; von einer Regel abweichen.
+ein Gespräch führen:
+  ausdruck: ein Gespräch führen
+  niveau: B1
+  bedeutung: Mit jemandem über ein Thema sprechen.
+  beispiele:
+  - Wir müssen ein Gespräch über die Planung führen.
+  - Sie führte ein langes Gespräch mit ihrem Lehrer.
+  beispiele_en:
+  - We need to have a conversation about the plans.
+  - She had a long conversation with her teacher.
+  gebrauch: Ein Gespräch mit jemandem über etwas führen; formeller als miteinander sprechen.
+etwas auf sich beruhen lassen:
+  ausdruck: etwas auf sich beruhen lassen
+  niveau: C1
+  bedeutung: Eine Angelegenheit nicht weiter verfolgen oder ansprechen.
+  beispiele:
+  - Nach der Entschuldigung ließ sie die Sache auf sich beruhen.
+  - Wir sollten den Streit nicht einfach auf sich beruhen lassen.
+  beispiele_en:
+  - After the apology, she let the matter rest.
+  - We shouldn't simply let the argument rest.
+  gebrauch: Eine Sache auf sich beruhen lassen bedeutet, sie nicht weiter zu behandeln.
