@@ -5,10 +5,10 @@ from bot.config import DEFAULT_DATA_DIR
 from bot.state import State
 
 
-def test_sixty_stored_collocations_render_without_an_app_link():
+def test_stored_collocations_render_without_an_app_link():
     store = collocations.load(DEFAULT_DATA_DIR / "collocations.yml")
     entries = {e.word: e.level for e in wordlist.load(DEFAULT_DATA_DIR / "words.yml")}
-    assert len(store) == 60
+    assert len(store) == 90
     for phrase, card in store.items():
         assert phrase == card.ausdruck
         assert entries[phrase] == card.niveau
@@ -27,6 +27,13 @@ def test_collocations_are_selected_in_order_without_repeating():
     assert first_card.ausdruck == "eine Entscheidung treffen"
     state.record(first_key, "2026-09-24")
     assert collocations.next_card(store, entries, state.posted)[1].ausdruck == "eine Pause machen"
+
+
+def test_next_post_after_exhausted_original_batch():
+    store = collocations.load(DEFAULT_DATA_DIR / "collocations.yml")
+    entries = wordlist.load(DEFAULT_DATA_DIR / "words.yml")
+    state = State.load(DEFAULT_DATA_DIR / "state.json")
+    assert collocations.next_card(store, entries, state.posted)[1].ausdruck == "eine Nachricht hinterlassen"
 
 
 def test_dry_run_needs_neither_an_api_key_nor_an_app_lookup(monkeypatch, capsys):
