@@ -1,6 +1,9 @@
 name: Kollokation des Tages
 
 on:
+  push:
+    paths:
+      - '.github/workflows/daily.yml'
   schedule:
     # One morning post at 08:00 Berlin time, including daylight saving time.
     - cron: "0 8 * * *"
